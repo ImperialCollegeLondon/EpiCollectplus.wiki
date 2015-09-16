@@ -1,0 +1,1 @@
+home page is a combination of `/html/base.html` and `/handlers/ui/siteHome.php`
