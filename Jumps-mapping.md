@@ -9,3 +9,5 @@ with index starting from 1
 CHECKBOX jumps are mapped like
 
 ref, value of option
+
+todo: double check what happens with index 0?
